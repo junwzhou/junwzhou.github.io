@@ -1,5 +1,14 @@
 # Publication metadata verified on 2026-08-30 from publisher/venue records, Crossref, DBLP, and the user's vetted Google Scholar catalog.
 # Committee records, obvious namesake results, fully open-access journal articles, and unconfirmed preprints are excluded.
+- scholar_order: 0
+  year: "2027"
+  title: "Perceptual Distributed Image Compression via Controlled Stochastic Reconstruction"
+  authors: "Guojun Xu; Jianwen Xiang; Yaning Xie; Yanchao Yang; Junwei Zhou"
+  venue: "Data Compression Conference (DCC 2027), accepted; proceedings pages pending"
+  doi: ""
+  publisher_url: ""
+  full_text_url: ""
+  code_url: "https://github.com/Mommqq/SPDIC"
 - scholar_order: 1
   year: "2026"
   title: "An improved LSS bird’s eye view generation algorithm for urban traffic scenarios"

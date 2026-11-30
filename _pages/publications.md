@@ -29,6 +29,7 @@ You can also find the latest citation information on <a href="{{ author.googlesc
       {% assign doi_url = "https://doi.org/" | append: pub.doi %}
       {% if pub.publisher_url != "" and pub.publisher_url != doi_url %}<a href="{{ pub.publisher_url }}" target="_blank" rel="noopener">Publisher</a>{% endif %}
       {% if pub.full_text_url != "" %}<a href="{{ pub.full_text_url }}" target="_blank" rel="noopener">Full text</a>{% endif %}
+      {% if pub.code_url %}<a href="{{ pub.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
     </p>
   </article>
 {% endfor %}

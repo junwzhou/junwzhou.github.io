@@ -43,10 +43,10 @@
 | Dong Fangchun | — |
 | Wang Linhao | 腾讯科技（北京）有限公司 CSIG 云与智慧产业事业群 |
 | [Li Tao](https://litaowsddw.github.io/) | 锐捷网络 |
-| Chen Jingyu | 上海非凸智能科技有限公司 |
+| [Chen Jingyu](https://dongqingcc.github.io/) | 上海非凸智能科技有限公司 |
 | Hou Yanbin | 美的 |
 | [Shen Jiaqi](https://jiaqshen.github.io/) | 亚信科技有限公司 |
-| Zhu Ying | 拼多多 |
+| [Zhu Ying](https://xxdivinestarxx.github.io/echodream12/) | 拼多多 |
 | [Li Jiaxin](https://li000306.github.io/) | 兴业银行 |
 | [Xu Guojun](https://mommqq.github.io/guojunxu/) | — |
 

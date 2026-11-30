@@ -43,10 +43,10 @@
 | Dong Fangchun | — |
 | Wang Linhao | Tencent Technology (Beijing) Co., Ltd., Cloud and Smart Industries Group (CSIG) |
 | [Li Tao](https://litaowsddw.github.io/) | Ruijie Networks Co |
-| Chen Jingyu |Shanghai Nonconvex Intelligent Technology Co |
+| [Chen Jingyu](https://dongqingcc.github.io/) |Shanghai Nonconvex Intelligent Technology Co |
 | Hou Yanbin | Midea Group Co |
 | [Shen Jiaqi](https://jiaqshen.github.io/) | AsiaInfo Technologies Limited |
-| Zhu Ying | Pinduoduo |
+| [Zhu Ying](https://xxdivinestarxx.github.io/echodream12/) | Pinduoduo |
 | [Li Jiaxin](https://li000306.github.io/) | Industrial Bank Co |
 | [Xu Guojun](https://mommqq.github.io/guojunxu/) | — |
 
