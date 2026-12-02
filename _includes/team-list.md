@@ -18,10 +18,10 @@
 | [Lin Maojiang](https://13358286610.github.io/) | — |
 | [Xie Yaning](https://xieyaningg.github.io/) | — |
 | [Zhou Xuan](https://xuan74587-cmd.github.io/) | — |
-| [Nirosha](https://github.com/NiroshaWeerarathna) | — |
+| [Muhudugamuwa Gamage Nirosha Darshani Weerarathna](https://github.com/NiroshaWeerarathna) | — |
 | [Saba Farahani](https://yuri99coder.github.io/sabafarahani.github.io/) | — |
-| [Wihangi](https://wihangisakunika.github.io/WihangiSakunika/) | — |
-| [Salem](https://alzabidi-salem.github.io/) | — |
+| [Luwishewage Wihangi Sakunika](https://wihangisakunika.github.io/WihangiSakunika/) | — |
+| [Salem Omar Abdullah Alzabidi](https://alzabidi-salem.github.io/) | — |
 
 ### 2025级
 
@@ -33,18 +33,18 @@
 | [Zhang Mingyang](https://zmy20030528.github.io/) | — |
 | [Pang Kailin](https://carlin-1.github.io/) | — |
 | [Tao Qian](https://zeronetao.github.io/) | — |
-| [ebou](https://ebousowe50.github.io/ebousowe/) | — |
-| [Mzgin](https://mzginmei.github.io/mzgin/) | — |
+| [Ebou A. Sowe](https://ebousowe50.github.io/ebousowe/) | — |
+| [Mzgin Mahdi Sulaiman](https://mzginmei.github.io/mzgin/) | — |
 
 ### 2024级
 
 | 姓名（拼音） | 就业/实习单位 |
 |---|---|
 | Dong Fangchun | — |
-| Wang Linhao | 腾讯科技（北京）有限公司 CSIG 云与智慧产业事业群 |
+| [Wang Linhao](https://xxdivinestarxx.github.io/#about) | 腾讯科技（北京）有限公司 CSIG 云与智慧产业事业群 |
 | [Li Tao](https://litaowsddw.github.io/) | 锐捷网络 |
 | [Chen Jingyu](https://dongqingcc.github.io/) | 上海非凸智能科技有限公司 |
-| Hou Yanbin | 美的 |
+| [Hou Yanbin](https://hybin125.github.io/hyb/) | 美的 |
 | [Shen Jiaqi](https://jiaqshen.github.io/) | 亚信科技有限公司 |
 | [Zhu Ying](https://xxdivinestarxx.github.io/echodream12/) | 拼多多 |
 | [Li Jiaxin](https://li000306.github.io/) | 兴业银行 |
